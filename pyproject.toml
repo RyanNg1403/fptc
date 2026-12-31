@@ -1,0 +1,25 @@
+[project]
+name = "fptc"
+version = "0.1.0"
+description = "Agent-friendly command-line client for the FPT Sovereign LLM Challenge portal"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["httpx>=0.27"]
+
+[project.scripts]
+fptc = "fptc.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.14"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/fptc"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+src = ["src"]

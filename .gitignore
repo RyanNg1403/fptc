@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+dist/
+kit/
+entry/
+*.safetensors
+session.json
+.DS_Store
